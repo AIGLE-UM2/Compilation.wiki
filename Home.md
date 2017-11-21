@@ -9,8 +9,8 @@ La première étape consiste à définir la structure de données VM et à impl�
 ;nomVm: nom de la vm sur laquelle faire l'opération
 ;tailleMem: la taille de la memoire allouer a la vm
 
-(defun make-vm (nomVm tailleMem)
-  (progn
+      (defun make-vm (nomVm tailleMem)
+         (progn
       ;création des registres spéciaux
       (setf (get nomVm 'FP) 0) ;Frame Pointer
       (setf (get nomVm 'SP) 0) ;Stack Pointer
