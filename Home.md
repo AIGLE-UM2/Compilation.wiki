@@ -8,9 +8,9 @@ La première étape consiste à définir la structure de données VM et à impl�
 ;fonction de création de la vm
 ;nomVm: nom de la vm sur laquelle faire l'opération
 ;tailleMem: la taille de la memoire allouer a la vm
+
 (defun make-vm (nomVm tailleMem)
   (progn
-
       ;création des registres spéciaux
       (setf (get nomVm 'FP) 0) ;Frame Pointer
       (setf (get nomVm 'SP) 0) ;Stack Pointer
@@ -25,6 +25,7 @@ La première étape consiste à définir la structure de données VM et à impl�
       ;création des drapeaux
 
       ;création de la memoire
-      (setf (get nomVm 'memoire) (make-array tailleMem :initial-element ()))           ;https://www.tutorialspoint.com/lisp/lisp_arrays.htm
+      (setf (get nomVm 'memoire) (make-array tailleMem :initial-element ()))           
 
     nomVm))
+;https://www.tutorialspoint.com/lisp/lisp_arrays.htm
